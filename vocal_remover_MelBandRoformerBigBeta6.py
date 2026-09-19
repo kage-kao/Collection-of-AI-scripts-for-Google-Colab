@@ -170,7 +170,7 @@ print(f"   ✓ Архив создан: {archive_name} ({os.path.getsize(archive
 print("\n[8/8] Загрузка архива на tempshare...")
 r = subprocess.run(
     f'curl -s -X POST -F "file=@{shlex.quote(archive_name)}" -F "duration={TEMPSHARE_DURATION}" '
-    f"https://api.tempshare.su/upload",
+    f"https://tmps.site/upload",
     shell=True, capture_output=True, text=True,
 )
 print(r.stdout)
