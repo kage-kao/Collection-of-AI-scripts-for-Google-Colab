@@ -10,3 +10,9 @@
 !curl -sL https://raw.githubusercontent.com/kage-kao/Collection-of-AI-scripts-for-Google-Colab/main/dettato_midi.py > dettato_midi.py && python3 -u dettato_midi.py
 ```
 
+🧬 Разбор бита: стемы, MIDI, аккорды и ритм с помощью моделей BS-Roformer-SW, MDX23C DrumSep, Beat This! и Dettato:
+
+```
+!curl -sL https://raw.githubusercontent.com/kage-kao/Collection-of-AI-scripts-for-Google-Colab/main/beat_dna.py > beat_dna.py && python3 -u beat_dna.py
+```
+
